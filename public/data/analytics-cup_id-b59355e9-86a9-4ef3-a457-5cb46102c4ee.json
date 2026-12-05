@@ -1,0 +1,39 @@
+{
+  "bestResult": {
+    "id": "ed84bbee-9286-4411-8b9a-9e7d57e35e94",
+    "total_score": 49484,
+    "participant_id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+    "participant_name": "svv1997",
+    "game_number": 1,
+    "cup_id": "b59355e9-86a9-4ef3-a457-5cb46102c4ee",
+    "cup_name": "Косоварские договоренности",
+    "rounds": []
+  },
+  "bestAverage": {
+    "participant_id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+    "participant_name": "svv1997",
+    "avg_score": 45437.28571428572,
+    "games_played": 21
+  },
+  "closestDistance": {
+    "distance_meters": 1,
+    "round_number": 1,
+    "participant_id": "3ebede6e-777d-4057-956b-50310c9fbb9e",
+    "participant_name": "nghtf",
+    "game_number": 3,
+    "cup_id": "fe103c47-afaa-437e-804c-22b249d58672",
+    "cup_name": "Кубок Соединенных Штатов Гренландии"
+  },
+  "bestAvgYears": {
+    "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+    "participant_name": "axnklv",
+    "avg_years_off": 2.772727272727273,
+    "games_played": 31
+  },
+  "bestAvgDistance": {
+    "participant_id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+    "participant_name": "svv1997",
+    "avg_distance": 135401.34285714285,
+    "games_played": 7
+  }
+}
