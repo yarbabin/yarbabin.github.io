@@ -11,16 +11,16 @@
     "cup_name": "Кубок Соединенных Штатов Гренландии",
     "cup_id": "fe103c47-afaa-437e-804c-22b249d58672"
   },
-  "averageResultAllTime": 45072.54838709677,
+  "averageResultAllTime": 45203.333333333336,
   "bestResultInCup": {
-    "total_score": 48229,
-    "game_number": 1,
+    "total_score": 48413,
+    "game_number": 3,
     "cup_name": "Косоварские договоренности",
     "cup_id": "b59355e9-86a9-4ef3-a457-5cb46102c4ee"
   },
-  "averageResultInCup": 48229,
+  "averageResultInCup": 47563.333333333336,
   "currentCupPlace": {
-    "place": 3,
+    "place": 2,
     "league_name": "Основа"
   },
   "previousCupsPlaces": [

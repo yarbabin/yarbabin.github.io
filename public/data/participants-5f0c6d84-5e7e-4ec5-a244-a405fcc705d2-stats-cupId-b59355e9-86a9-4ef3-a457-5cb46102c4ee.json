@@ -11,16 +11,16 @@
     "cup_name": "Американский халифат",
     "cup_id": "d8e5f97a-b20f-4750-9656-21fbe2169d77"
   },
-  "averageResultAllTime": 41745.26666666667,
+  "averageResultAllTime": 41925.71875,
   "bestResultInCup": {
-    "total_score": 44124,
-    "game_number": 1,
+    "total_score": 46002,
+    "game_number": 3,
     "cup_name": "Косоварские договоренности",
     "cup_id": "b59355e9-86a9-4ef3-a457-5cb46102c4ee"
   },
-  "averageResultInCup": 44124,
+  "averageResultInCup": 44463,
   "currentCupPlace": {
-    "place": 7,
+    "place": 8,
     "league_name": "Основа"
   },
   "previousCupsPlaces": [

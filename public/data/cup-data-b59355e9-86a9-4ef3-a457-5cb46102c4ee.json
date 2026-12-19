@@ -16,9 +16,512 @@
       "isBottomLeague": false,
       "leaderboard": [
         {
+          "id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+          "name": "svv1997",
+          "totalGp": 76,
+          "games": {
+            "1": {
+              "score": 49484,
+              "gp": 25,
+              "bonus": 0,
+              "total": 25,
+              "rank": 1,
+              "rounds": []
+            },
+            "2": {
+              "score": 48032,
+              "gp": 25,
+              "bonus": 0,
+              "total": 25,
+              "rank": 1,
+              "rounds": []
+            },
+            "3": {
+              "score": 49050,
+              "gp": 25,
+              "bonus": 1,
+              "total": 26,
+              "rank": 1,
+              "rounds": [
+                {
+                  "id": "f19300c0-b29e-451a-8a3b-1b46f04c60e0",
+                  "game_result_id": "c789d644-63d2-4e1f-807b-95129dc795b6",
+                  "round_number": 1,
+                  "score": 9956,
+                  "years_off": 1,
+                  "distance_meters": 318,
+                  "created_at": "2026-12-19 08:56:07",
+                  "participant_id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+                  "game_number": 3
+                },
+                {
+                  "id": "4fb5f7e9-df36-42d6-abee-3eed9e262dcf",
+                  "game_result_id": "c789d644-63d2-4e1f-807b-95129dc795b6",
+                  "round_number": 2,
+                  "score": 9960,
+                  "years_off": 1,
+                  "distance_meters": 161,
+                  "created_at": "2026-12-19 08:56:07",
+                  "participant_id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+                  "game_number": 3
+                },
+                {
+                  "id": "f2d58d9d-7e9f-41bf-b562-4f4218733180",
+                  "game_result_id": "c789d644-63d2-4e1f-807b-95129dc795b6",
+                  "round_number": 3,
+                  "score": 9136,
+                  "years_off": 3,
+                  "distance_meters": 165700,
+                  "created_at": "2026-12-19 08:56:07",
+                  "participant_id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+                  "game_number": 3
+                },
+                {
+                  "id": "b2fe73bc-fdcc-4062-998a-faa5b9d92525",
+                  "game_result_id": "c789d644-63d2-4e1f-807b-95129dc795b6",
+                  "round_number": 4,
+                  "score": 10000,
+                  "years_off": 0,
+                  "distance_meters": 6600,
+                  "created_at": "2026-12-19 08:56:07",
+                  "participant_id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+                  "game_number": 3
+                },
+                {
+                  "id": "ea0a4966-d610-47e9-adfb-4b4a90a4ae95",
+                  "game_result_id": "c789d644-63d2-4e1f-807b-95129dc795b6",
+                  "round_number": 5,
+                  "score": 9998,
+                  "years_off": 0,
+                  "distance_meters": 63,
+                  "created_at": "2026-12-19 08:56:07",
+                  "participant_id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+                  "game_number": 3
+                }
+              ]
+            }
+          },
+          "cumulativeGp": {
+            "1": 25,
+            "2": 50,
+            "3": 76
+          },
+          "trend": "same"
+        },
+        {
+          "id": "1055519d-715b-4e13-888e-9107011d9fbb",
+          "name": "axnklv",
+          "totalGp": 56,
+          "games": {
+            "1": {
+              "score": 48229,
+              "gp": 20,
+              "bonus": 0,
+              "total": 20,
+              "rank": 2,
+              "rounds": [
+                {
+                  "id": "9ec19683-5235-42f3-b65d-0803d115a683",
+                  "game_result_id": "c0033138-6ad7-447b-90f2-c00f9a66018b",
+                  "round_number": 1,
+                  "score": 9841,
+                  "years_off": 2,
+                  "distance_meters": 1100,
+                  "created_at": "2026-12-05 08:38:53",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 1
+                },
+                {
+                  "id": "d3508fd2-23a8-4429-a7ee-0402054abbd8",
+                  "game_result_id": "c0033138-6ad7-447b-90f2-c00f9a66018b",
+                  "round_number": 2,
+                  "score": 9970,
+                  "years_off": 0,
+                  "distance_meters": 1600,
+                  "created_at": "2026-12-05 08:38:53",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 1
+                },
+                {
+                  "id": "52338186-1240-4487-ba7f-03d0cc0cfea3",
+                  "game_result_id": "c0033138-6ad7-447b-90f2-c00f9a66018b",
+                  "round_number": 3,
+                  "score": 9979,
+                  "years_off": 0,
+                  "distance_meters": 947,
+                  "created_at": "2026-12-05 08:38:53",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 1
+                },
+                {
+                  "id": "94ff1035-8d1a-435a-87b8-dc1cb830348c",
+                  "game_result_id": "c0033138-6ad7-447b-90f2-c00f9a66018b",
+                  "round_number": 4,
+                  "score": 9992,
+                  "years_off": 0,
+                  "distance_meters": 235,
+                  "created_at": "2026-12-05 08:38:53",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 1
+                },
+                {
+                  "id": "08d3e110-39c5-4f1c-b1ba-101e382a6b75",
+                  "game_result_id": "c0033138-6ad7-447b-90f2-c00f9a66018b",
+                  "round_number": 5,
+                  "score": 8447,
+                  "years_off": 8,
+                  "distance_meters": 560,
+                  "created_at": "2026-12-05 08:38:53",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 1
+                }
+              ]
+            },
+            "2": {
+              "score": 46048,
+              "gp": 17,
+              "bonus": 0,
+              "total": 17,
+              "rank": 3,
+              "rounds": [
+                {
+                  "id": "5814d820-e14a-427f-a570-68d608325126",
+                  "game_result_id": "58185931-579b-4952-837c-8aad016853a3",
+                  "round_number": 1,
+                  "score": 8823,
+                  "years_off": 3,
+                  "distance_meters": 313900,
+                  "created_at": "2026-12-19 08:52:56",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 2
+                },
+                {
+                  "id": "d87d122e-64e6-4e23-ae17-e8701491d815",
+                  "game_result_id": "58185931-579b-4952-837c-8aad016853a3",
+                  "round_number": 2,
+                  "score": 8312,
+                  "years_off": 0,
+                  "distance_meters": 773700,
+                  "created_at": "2026-12-19 08:52:56",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 2
+                },
+                {
+                  "id": "adc36548-aa86-46e5-9ede-abc91716fd68",
+                  "game_result_id": "58185931-579b-4952-837c-8aad016853a3",
+                  "round_number": 3,
+                  "score": 9837,
+                  "years_off": 2,
+                  "distance_meters": 1500,
+                  "created_at": "2026-12-19 08:52:56",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 2
+                },
+                {
+                  "id": "2b17c43f-738d-47a2-91aa-38dab1e0a1ae",
+                  "game_result_id": "58185931-579b-4952-837c-8aad016853a3",
+                  "round_number": 4,
+                  "score": 9861,
+                  "years_off": 2,
+                  "distance_meters": 101,
+                  "created_at": "2026-12-19 08:52:56",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 2
+                },
+                {
+                  "id": "96d4fbd1-f89e-4f47-a86d-e3e3a81bf4a3",
+                  "game_result_id": "58185931-579b-4952-837c-8aad016853a3",
+                  "round_number": 5,
+                  "score": 9215,
+                  "years_off": 5,
+                  "distance_meters": 3100,
+                  "created_at": "2026-12-19 08:52:56",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 2
+                }
+              ]
+            },
+            "3": {
+              "score": 48413,
+              "gp": 17,
+              "bonus": 2,
+              "total": 19,
+              "rank": 3,
+              "rounds": [
+                {
+                  "id": "d2ac7890-b03e-4e7c-a276-33d3eee736f2",
+                  "game_result_id": "0bc1c450-6f7c-4cd4-8d7e-bbdd9da4c2ef",
+                  "round_number": 1,
+                  "score": 8990,
+                  "years_off": 6,
+                  "distance_meters": 311,
+                  "created_at": "2026-12-19 08:55:56",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 3
+                },
+                {
+                  "id": "58149804-7693-4734-b5cf-c55f63d111c1",
+                  "game_result_id": "0bc1c450-6f7c-4cd4-8d7e-bbdd9da4c2ef",
+                  "round_number": 2,
+                  "score": 9893,
+                  "years_off": 1,
+                  "distance_meters": 6600,
+                  "created_at": "2026-12-19 08:55:56",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 3
+                },
+                {
+                  "id": "98006697-36ad-458d-8402-ef1d760714fa",
+                  "game_result_id": "0bc1c450-6f7c-4cd4-8d7e-bbdd9da4c2ef",
+                  "round_number": 3,
+                  "score": 9530,
+                  "years_off": 2,
+                  "distance_meters": 74000,
+                  "created_at": "2026-12-19 08:55:56",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 3
+                },
+                {
+                  "id": "17303d67-125e-4e87-bb16-fb0baa723693",
+                  "game_result_id": "0bc1c450-6f7c-4cd4-8d7e-bbdd9da4c2ef",
+                  "round_number": 4,
+                  "score": 10000,
+                  "years_off": 0,
+                  "distance_meters": 25,
+                  "created_at": "2026-12-19 08:55:56",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 3
+                },
+                {
+                  "id": "6ce111ee-c679-48c0-8258-45b53f5da2d2",
+                  "game_result_id": "0bc1c450-6f7c-4cd4-8d7e-bbdd9da4c2ef",
+                  "round_number": 5,
+                  "score": 10000,
+                  "years_off": 0,
+                  "distance_meters": 10,
+                  "created_at": "2026-12-19 08:55:56",
+                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "game_number": 3
+                }
+              ]
+            }
+          },
+          "cumulativeGp": {
+            "1": 20,
+            "2": 37,
+            "3": 56
+          },
+          "trend": "same"
+        },
+        {
+          "id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+          "name": "GBrooklyn",
+          "totalGp": 55,
+          "games": {
+            "1": {
+              "score": 46007,
+              "gp": 15,
+              "bonus": 0,
+              "total": 15,
+              "rank": 4,
+              "rounds": [
+                {
+                  "id": "79459702-86e3-4f51-9195-983ed9082c03",
+                  "game_result_id": "b324b06f-b033-43fa-9956-aac48cd7a0b2",
+                  "round_number": 1,
+                  "score": 9851,
+                  "years_off": 2,
+                  "distance_meters": 484,
+                  "created_at": "2026-12-05 08:36:47",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 1
+                },
+                {
+                  "id": "d9f26666-3341-407a-be29-0fa3713271b6",
+                  "game_result_id": "b324b06f-b033-43fa-9956-aac48cd7a0b2",
+                  "round_number": 2,
+                  "score": 8844,
+                  "years_off": 5,
+                  "distance_meters": 103000,
+                  "created_at": "2026-12-05 08:36:47",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 1
+                },
+                {
+                  "id": "24ef0b78-bb3a-45fb-9e71-e6b94ebb6554",
+                  "game_result_id": "b324b06f-b033-43fa-9956-aac48cd7a0b2",
+                  "round_number": 3,
+                  "score": 7662,
+                  "years_off": 11,
+                  "distance_meters": 4300,
+                  "created_at": "2026-12-05 08:36:47",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 1
+                },
+                {
+                  "id": "02f30190-7f7a-4aab-acda-d2c66393d0db",
+                  "game_result_id": "b324b06f-b033-43fa-9956-aac48cd7a0b2",
+                  "round_number": 4,
+                  "score": 9959,
+                  "years_off": 1,
+                  "distance_meters": 183,
+                  "created_at": "2026-12-05 08:36:47",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 1
+                },
+                {
+                  "id": "45b702cf-d9bd-4c1f-adf4-c544434ae0c7",
+                  "game_result_id": "b324b06f-b033-43fa-9956-aac48cd7a0b2",
+                  "round_number": 5,
+                  "score": 9691,
+                  "years_off": 3,
+                  "distance_meters": 573,
+                  "created_at": "2026-12-05 08:36:47",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 1
+                }
+              ]
+            },
+            "2": {
+              "score": 46725,
+              "gp": 20,
+              "bonus": 0,
+              "total": 20,
+              "rank": 2,
+              "rounds": [
+                {
+                  "id": "954f6b46-edf3-4909-851a-fa5d9eaec00e",
+                  "game_result_id": "9e6534fb-583f-4cd8-8036-549fc5cadae6",
+                  "round_number": 1,
+                  "score": 8814,
+                  "years_off": 3,
+                  "distance_meters": 318400,
+                  "created_at": "2026-12-19 08:53:07",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 2
+                },
+                {
+                  "id": "1ab4940f-f380-488a-9464-25ac5eb9590d",
+                  "game_result_id": "9e6534fb-583f-4cd8-8036-549fc5cadae6",
+                  "round_number": 2,
+                  "score": 9224,
+                  "years_off": 5,
+                  "distance_meters": 2100,
+                  "created_at": "2026-12-19 08:53:07",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 2
+                },
+                {
+                  "id": "f7ad3093-efa6-4f14-b312-af1b7cfdd5e8",
+                  "game_result_id": "9e6534fb-583f-4cd8-8036-549fc5cadae6",
+                  "round_number": 3,
+                  "score": 9942,
+                  "years_off": 0,
+                  "distance_meters": 4500,
+                  "created_at": "2026-12-19 08:53:07",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 2
+                },
+                {
+                  "id": "6f3ae7b8-aac2-4d32-bda0-5091391e3a43",
+                  "game_result_id": "9e6534fb-583f-4cd8-8036-549fc5cadae6",
+                  "round_number": 4,
+                  "score": 9496,
+                  "years_off": 4,
+                  "distance_meters": 108,
+                  "created_at": "2026-12-19 08:53:07",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 2
+                },
+                {
+                  "id": "7dd54f92-da41-4151-a0e5-31208fa589fb",
+                  "game_result_id": "9e6534fb-583f-4cd8-8036-549fc5cadae6",
+                  "round_number": 5,
+                  "score": 9249,
+                  "years_off": 5,
+                  "distance_meters": 344,
+                  "created_at": "2026-12-19 08:53:07",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 2
+                }
+              ]
+            },
+            "3": {
+              "score": 48972,
+              "gp": 20,
+              "bonus": 0,
+              "total": 20,
+              "rank": 2,
+              "rounds": [
+                {
+                  "id": "3ccd37a0-3367-4531-bc22-9e4c2cb170d7",
+                  "game_result_id": "9ae2814c-1628-49d6-8b36-bbc43b46fbfe",
+                  "round_number": 1,
+                  "score": 9966,
+                  "years_off": 1,
+                  "distance_meters": 13,
+                  "created_at": "2026-12-19 08:55:17",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 3
+                },
+                {
+                  "id": "10ab9452-f045-489a-8c74-c225e5285cc7",
+                  "game_result_id": "9ae2814c-1628-49d6-8b36-bbc43b46fbfe",
+                  "round_number": 2,
+                  "score": 9349,
+                  "years_off": 4,
+                  "distance_meters": 21100,
+                  "created_at": "2026-12-19 08:55:17",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 3
+                },
+                {
+                  "id": "db26a92c-9f03-4192-b1a8-730fe645ca25",
+                  "game_result_id": "9ae2814c-1628-49d6-8b36-bbc43b46fbfe",
+                  "round_number": 3,
+                  "score": 9669,
+                  "years_off": 0,
+                  "distance_meters": 72400,
+                  "created_at": "2026-12-19 08:55:17",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 3
+                },
+                {
+                  "id": "49b58457-77aa-40ef-a03d-7f07b3037a98",
+                  "game_result_id": "9ae2814c-1628-49d6-8b36-bbc43b46fbfe",
+                  "round_number": 4,
+                  "score": 9999,
+                  "years_off": 0,
+                  "distance_meters": 52,
+                  "created_at": "2026-12-19 08:55:17",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 3
+                },
+                {
+                  "id": "17945f98-49d5-41cf-b2b4-5fd2deca4109",
+                  "game_result_id": "9ae2814c-1628-49d6-8b36-bbc43b46fbfe",
+                  "round_number": 5,
+                  "score": 9889,
+                  "years_off": 0,
+                  "distance_meters": 374,
+                  "created_at": "2026-12-19 08:55:17",
+                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "game_number": 3
+                }
+              ]
+            }
+          },
+          "cumulativeGp": {
+            "1": 15,
+            "2": 35,
+            "3": 55
+          },
+          "trend": "same"
+        },
+        {
           "id": "71f47829-990d-449f-a0e0-4ff88d0c7efc",
           "name": "yarbabin",
-          "totalGp": 44,
+          "totalGp": 43,
           "games": {
             "1": {
               "score": 47229,
@@ -86,10 +589,10 @@
             },
             "2": {
               "score": 45528,
-              "gp": 25,
+              "gp": 15,
               "bonus": 2,
-              "total": 27,
-              "rank": 1,
+              "total": 17,
+              "rank": 4,
               "rounds": [
                 {
                   "id": "da4a1a67-f997-4531-b893-e5eb35df2c50",
@@ -147,185 +650,898 @@
                   "game_number": 2
                 }
               ]
+            },
+            "3": {
+              "score": 45721,
+              "gp": 9,
+              "bonus": 0,
+              "total": 9,
+              "rank": 8,
+              "rounds": [
+                {
+                  "id": "09dfb8ca-52ae-4cdc-af72-cf2075658d77",
+                  "game_result_id": "3a1d5208-ecdb-4d21-bff7-448b063ab260",
+                  "round_number": 1,
+                  "score": 9235,
+                  "years_off": 5,
+                  "distance_meters": 1200,
+                  "created_at": "2026-12-19 08:53:52",
+                  "participant_id": "71f47829-990d-449f-a0e0-4ff88d0c7efc",
+                  "game_number": 3
+                },
+                {
+                  "id": "e1b0aced-853e-41ef-af52-7bb287fdf1b4",
+                  "game_result_id": "3a1d5208-ecdb-4d21-bff7-448b063ab260",
+                  "round_number": 2,
+                  "score": 8887,
+                  "years_off": 6,
+                  "distance_meters": 13300,
+                  "created_at": "2026-12-19 08:53:52",
+                  "participant_id": "71f47829-990d-449f-a0e0-4ff88d0c7efc",
+                  "game_number": 3
+                },
+                {
+                  "id": "01ca1946-8ba1-4729-910b-870773fa6a7e",
+                  "game_result_id": "3a1d5208-ecdb-4d21-bff7-448b063ab260",
+                  "round_number": 3,
+                  "score": 8130,
+                  "years_off": 8,
+                  "distance_meters": 72800,
+                  "created_at": "2026-12-19 08:53:52",
+                  "participant_id": "71f47829-990d-449f-a0e0-4ff88d0c7efc",
+                  "game_number": 3
+                },
+                {
+                  "id": "a1b8ec63-30bf-4599-bad4-8d03b9efb035",
+                  "game_result_id": "3a1d5208-ecdb-4d21-bff7-448b063ab260",
+                  "round_number": 4,
+                  "score": 9970,
+                  "years_off": 0,
+                  "distance_meters": 1600,
+                  "created_at": "2026-12-19 08:53:52",
+                  "participant_id": "71f47829-990d-449f-a0e0-4ff88d0c7efc",
+                  "game_number": 3
+                },
+                {
+                  "id": "1cdfced1-ecd8-404a-9e96-dc86c3da7aaf",
+                  "game_result_id": "3a1d5208-ecdb-4d21-bff7-448b063ab260",
+                  "round_number": 5,
+                  "score": 9499,
+                  "years_off": 4,
+                  "distance_meters": 54,
+                  "created_at": "2026-12-19 08:53:52",
+                  "participant_id": "71f47829-990d-449f-a0e0-4ff88d0c7efc",
+                  "game_number": 3
+                }
+              ]
             }
           },
           "cumulativeGp": {
             "1": 17,
-            "2": 44
+            "2": 34,
+            "3": 43
+          },
+          "trend": "same"
+        },
+        {
+          "id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+          "name": "n_pikhovkin",
+          "totalGp": 36,
+          "games": {
+            "1": {
+              "score": 44407,
+              "gp": 11,
+              "bonus": 0,
+              "total": 11,
+              "rank": 6,
+              "rounds": [
+                {
+                  "id": "b8cebbb7-4412-4f16-ae1b-66bb9655b4d1",
+                  "game_result_id": "7f0f700f-cfc7-47c5-91e7-0d11bb8e9233",
+                  "round_number": 1,
+                  "score": 7702,
+                  "years_off": 11,
+                  "distance_meters": 554,
+                  "created_at": "2026-12-05 08:37:09",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 1
+                },
+                {
+                  "id": "aa453f7d-d91d-4ae4-af06-c413729bc6fe",
+                  "game_result_id": "7f0f700f-cfc7-47c5-91e7-0d11bb8e9233",
+                  "round_number": 2,
+                  "score": 8685,
+                  "years_off": 5,
+                  "distance_meters": 167900,
+                  "created_at": "2026-12-05 08:37:09",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 1
+                },
+                {
+                  "id": "56ba9089-0b0b-4d61-a412-a1aed3cb93d8",
+                  "game_result_id": "7f0f700f-cfc7-47c5-91e7-0d11bb8e9233",
+                  "round_number": 3,
+                  "score": 9465,
+                  "years_off": 4,
+                  "distance_meters": 2000,
+                  "created_at": "2026-12-05 08:37:09",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 1
+                },
+                {
+                  "id": "ab526c08-091b-4016-b4fa-1e7ac4efc8bb",
+                  "game_result_id": "7f0f700f-cfc7-47c5-91e7-0d11bb8e9233",
+                  "round_number": 4,
+                  "score": 9839,
+                  "years_off": 0,
+                  "distance_meters": 23400,
+                  "created_at": "2026-12-05 08:37:09",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 1
+                },
+                {
+                  "id": "05b365d0-a66e-42ec-8dad-4dbc9670e5db",
+                  "game_result_id": "7f0f700f-cfc7-47c5-91e7-0d11bb8e9233",
+                  "round_number": 5,
+                  "score": 8716,
+                  "years_off": 7,
+                  "distance_meters": 546,
+                  "created_at": "2026-12-05 08:37:09",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 1
+                }
+              ]
+            },
+            "2": {
+              "score": 45205,
+              "gp": 13,
+              "bonus": 0,
+              "total": 13,
+              "rank": 5,
+              "rounds": [
+                {
+                  "id": "678787b0-6704-4aa5-b5bd-dc9bc0e956aa",
+                  "game_result_id": "8a0553d1-99be-4e00-8c28-3d5eb374ff45",
+                  "round_number": 1,
+                  "score": 8818,
+                  "years_off": 3,
+                  "distance_meters": 316200,
+                  "created_at": "2026-12-19 08:51:51",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 2
+                },
+                {
+                  "id": "884b5f7f-789e-4838-9eaa-1b3f6c5df0c8",
+                  "game_result_id": "8a0553d1-99be-4e00-8c28-3d5eb374ff45",
+                  "round_number": 2,
+                  "score": 7582,
+                  "years_off": 5,
+                  "distance_meters": 767800,
+                  "created_at": "2026-12-19 08:51:51",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 2
+                },
+                {
+                  "id": "313c5b59-f23c-434f-bbe1-983caf1408e2",
+                  "game_result_id": "8a0553d1-99be-4e00-8c28-3d5eb374ff45",
+                  "round_number": 3,
+                  "score": 9572,
+                  "years_off": 2,
+                  "distance_meters": 60200,
+                  "created_at": "2026-12-19 08:51:51",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 2
+                },
+                {
+                  "id": "76dc4271-74d8-4f37-85d5-ab11e8442d36",
+                  "game_result_id": "8a0553d1-99be-4e00-8c28-3d5eb374ff45",
+                  "round_number": 4,
+                  "score": 9995,
+                  "years_off": 0,
+                  "distance_meters": 148,
+                  "created_at": "2026-12-19 08:51:51",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 2
+                },
+                {
+                  "id": "5ca76b37-750f-45a8-b5e9-679bd664270b",
+                  "game_result_id": "8a0553d1-99be-4e00-8c28-3d5eb374ff45",
+                  "round_number": 5,
+                  "score": 9238,
+                  "years_off": 5,
+                  "distance_meters": 1000,
+                  "created_at": "2026-12-19 08:51:51",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 2
+                }
+              ]
+            },
+            "3": {
+              "score": 46891,
+              "gp": 11,
+              "bonus": 1,
+              "total": 12,
+              "rank": 6,
+              "rounds": [
+                {
+                  "id": "f250abda-dc55-46b3-b924-2424856c78d8",
+                  "game_result_id": "e51ccae5-937a-4b9e-a58b-5cad8fc7bf9b",
+                  "round_number": 1,
+                  "score": 9391,
+                  "years_off": 4,
+                  "distance_meters": 12600,
+                  "created_at": "2026-12-19 08:55:43",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 3
+                },
+                {
+                  "id": "9d17d930-b7bb-410d-900d-eec25618e95c",
+                  "game_result_id": "e51ccae5-937a-4b9e-a58b-5cad8fc7bf9b",
+                  "round_number": 2,
+                  "score": 8575,
+                  "years_off": 4,
+                  "distance_meters": 335500,
+                  "created_at": "2026-12-19 08:55:43",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 3
+                },
+                {
+                  "id": "7cbe0559-fd2f-446a-9e47-dc7e2124ba37",
+                  "game_result_id": "e51ccae5-937a-4b9e-a58b-5cad8fc7bf9b",
+                  "round_number": 3,
+                  "score": 8936,
+                  "years_off": 5,
+                  "distance_meters": 70100,
+                  "created_at": "2026-12-19 08:55:43",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 3
+                },
+                {
+                  "id": "a2a90893-992a-4bb0-9f42-9d640f37e020",
+                  "game_result_id": "e51ccae5-937a-4b9e-a58b-5cad8fc7bf9b",
+                  "round_number": 4,
+                  "score": 10000,
+                  "years_off": 0,
+                  "distance_meters": 49,
+                  "created_at": "2026-12-19 08:55:43",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 3
+                },
+                {
+                  "id": "ca3a6dda-3b19-4e49-8c0d-5f66205d236a",
+                  "game_result_id": "e51ccae5-937a-4b9e-a58b-5cad8fc7bf9b",
+                  "round_number": 5,
+                  "score": 9989,
+                  "years_off": 0,
+                  "distance_meters": 371,
+                  "created_at": "2026-12-19 08:55:43",
+                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
+                  "game_number": 3
+                }
+              ]
+            }
+          },
+          "cumulativeGp": {
+            "1": 11,
+            "2": 24,
+            "3": 36
+          },
+          "trend": "same"
+        },
+        {
+          "id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+          "name": "tudvasov",
+          "totalGp": 33,
+          "games": {
+            "1": {
+              "score": 37809,
+              "gp": 8,
+              "bonus": 0,
+              "total": 8,
+              "rank": 9,
+              "rounds": [
+                {
+                  "id": "6ab1bf4c-4f6f-47b9-a4be-3f691b253731",
+                  "game_result_id": "c4d144df-0d60-4c36-9c89-c5f53fbae111",
+                  "round_number": 1,
+                  "score": 8970,
+                  "years_off": 6,
+                  "distance_meters": 1700,
+                  "created_at": "2026-12-05 08:39:08",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 1
+                },
+                {
+                  "id": "fec147d7-be78-4311-8c21-321f0b789936",
+                  "game_result_id": "c4d144df-0d60-4c36-9c89-c5f53fbae111",
+                  "round_number": 2,
+                  "score": 6176,
+                  "years_off": 15,
+                  "distance_meters": 260000,
+                  "created_at": "2026-12-05 08:39:08",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 1
+                },
+                {
+                  "id": "3637361b-325a-4f2b-8686-632025a87111",
+                  "game_result_id": "c4d144df-0d60-4c36-9c89-c5f53fbae111",
+                  "round_number": 3,
+                  "score": 3009,
+                  "years_off": 10,
+                  "distance_meters": 6757300,
+                  "created_at": "2026-12-05 08:39:08",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 1
+                },
+                {
+                  "id": "e1b19b35-4014-4c15-9164-11b72609fa2a",
+                  "game_result_id": "c4d144df-0d60-4c36-9c89-c5f53fbae111",
+                  "round_number": 4,
+                  "score": 9815,
+                  "years_off": 2,
+                  "distance_meters": 3600,
+                  "created_at": "2026-12-05 08:39:08",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 1
+                },
+                {
+                  "id": "f96288a2-6c0e-4eed-9af1-bed3ccb0168b",
+                  "game_result_id": "c4d144df-0d60-4c36-9c89-c5f53fbae111",
+                  "round_number": 5,
+                  "score": 9839,
+                  "years_off": 2,
+                  "distance_meters": 1300,
+                  "created_at": "2026-12-05 08:39:08",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 1
+                }
+              ]
+            },
+            "2": {
+              "score": 38818,
+              "gp": 9,
+              "bonus": 0,
+              "total": 9,
+              "rank": 8,
+              "rounds": [
+                {
+                  "id": "d45cb6cc-cc0a-4c21-a73a-92ce0eb35f4a",
+                  "game_result_id": "d5d40fee-178e-43cf-b80b-a5c2f8405e6f",
+                  "round_number": 1,
+                  "score": 7563,
+                  "years_off": 8,
+                  "distance_meters": 322100,
+                  "created_at": "2026-12-19 08:51:25",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 2
+                },
+                {
+                  "id": "5bef1bad-fbfd-408c-ac85-c08c427c3021",
+                  "game_result_id": "d5d40fee-178e-43cf-b80b-a5c2f8405e6f",
+                  "round_number": 2,
+                  "score": 6262,
+                  "years_off": 10,
+                  "distance_meters": 774300,
+                  "created_at": "2026-12-19 08:51:25",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 2
+                },
+                {
+                  "id": "bbeff790-4b5f-4b25-90c6-d23d99ab7052",
+                  "game_result_id": "d5d40fee-178e-43cf-b80b-a5c2f8405e6f",
+                  "round_number": 3,
+                  "score": 8422,
+                  "years_off": 8,
+                  "distance_meters": 25000,
+                  "created_at": "2026-12-19 08:51:25",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 2
+                },
+                {
+                  "id": "043ca59d-a6f9-4030-b49b-f53881fc4a69",
+                  "game_result_id": "d5d40fee-178e-43cf-b80b-a5c2f8405e6f",
+                  "round_number": 4,
+                  "score": 8671,
+                  "years_off": 7,
+                  "distance_meters": 48000,
+                  "created_at": "2026-12-19 08:51:25",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 2
+                },
+                {
+                  "id": "9c050344-9854-4a75-b1bc-e83c5beaed31",
+                  "game_result_id": "d5d40fee-178e-43cf-b80b-a5c2f8405e6f",
+                  "round_number": 5,
+                  "score": 7900,
+                  "years_off": 10,
+                  "distance_meters": 38000,
+                  "created_at": "2026-12-19 08:51:25",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 2
+                }
+              ]
+            },
+            "3": {
+              "score": 47901,
+              "gp": 15,
+              "bonus": 1,
+              "total": 16,
+              "rank": 4,
+              "rounds": [
+                {
+                  "id": "2c1d3590-bd33-4b3f-8554-dde84b871c84",
+                  "game_result_id": "a9b5caa9-183a-4297-97cf-fc51ac814503",
+                  "round_number": 1,
+                  "score": 9876,
+                  "years_off": 1,
+                  "distance_meters": 9300,
+                  "created_at": "2026-12-19 08:53:42",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 3
+                },
+                {
+                  "id": "e4e1021c-95dc-4f69-b78f-3a6547e685f7",
+                  "game_result_id": "a9b5caa9-183a-4297-97cf-fc51ac814503",
+                  "round_number": 2,
+                  "score": 8892,
+                  "years_off": 6,
+                  "distance_meters": 12400,
+                  "created_at": "2026-12-19 08:53:42",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 3
+                },
+                {
+                  "id": "f9a2d0b7-8066-431f-baa9-8f82e6526cb1",
+                  "game_result_id": "a9b5caa9-183a-4297-97cf-fc51ac814503",
+                  "round_number": 3,
+                  "score": 9168,
+                  "years_off": 4,
+                  "distance_meters": 72900,
+                  "created_at": "2026-12-19 08:53:42",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 3
+                },
+                {
+                  "id": "60b58cc3-5407-4458-a0fb-a38ea08f3b49",
+                  "game_result_id": "a9b5caa9-183a-4297-97cf-fc51ac814503",
+                  "round_number": 4,
+                  "score": 10000,
+                  "years_off": 0,
+                  "distance_meters": 45,
+                  "created_at": "2026-12-19 08:53:42",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 3
+                },
+                {
+                  "id": "44998c27-3ec1-49d1-8aeb-2448ca3deb58",
+                  "game_result_id": "a9b5caa9-183a-4297-97cf-fc51ac814503",
+                  "round_number": 5,
+                  "score": 9965,
+                  "years_off": 1,
+                  "distance_meters": 58,
+                  "created_at": "2026-12-19 08:53:42",
+                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+                  "game_number": 3
+                }
+              ]
+            }
+          },
+          "cumulativeGp": {
+            "1": 8,
+            "2": 17,
+            "3": 33
           },
           "trend": "up"
         },
         {
-          "id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
-          "name": "svv1997",
-          "totalGp": 25,
+          "id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
+          "name": "gospodinmir",
+          "totalGp": 32,
           "games": {
             "1": {
-              "score": 49484,
-              "gp": 25,
+              "score": 41315,
+              "gp": 9,
               "bonus": 0,
-              "total": 25,
-              "rank": 1,
-              "rounds": []
-            }
-          },
-          "cumulativeGp": {
-            "1": 25,
-            "2": 25
-          },
-          "trend": "same"
-        },
-        {
-          "id": "1055519d-715b-4e13-888e-9107011d9fbb",
-          "name": "axnklv",
-          "totalGp": 20,
-          "games": {
-            "1": {
-              "score": 48229,
-              "gp": 20,
-              "bonus": 0,
-              "total": 20,
-              "rank": 2,
+              "total": 9,
+              "rank": 8,
               "rounds": [
                 {
-                  "id": "9ec19683-5235-42f3-b65d-0803d115a683",
-                  "game_result_id": "c0033138-6ad7-447b-90f2-c00f9a66018b",
+                  "id": "de9f48d4-9d27-41c5-80ee-0f40aea5ca50",
+                  "game_result_id": "9b34fb91-936b-4bdb-b36b-57f21281f110",
                   "round_number": 1,
-                  "score": 9841,
-                  "years_off": 2,
-                  "distance_meters": 1100,
-                  "created_at": "2026-12-05 08:38:53",
-                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
+                  "score": 8992,
+                  "years_off": 6,
+                  "distance_meters": 227,
+                  "created_at": "2026-12-05 08:38:32",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
                   "game_number": 1
                 },
                 {
-                  "id": "d3508fd2-23a8-4429-a7ee-0402054abbd8",
-                  "game_result_id": "c0033138-6ad7-447b-90f2-c00f9a66018b",
+                  "id": "0ed13e05-a5e7-48a3-b1b6-23d8754a5d50",
+                  "game_result_id": "9b34fb91-936b-4bdb-b36b-57f21281f110",
                   "round_number": 2,
-                  "score": 9970,
-                  "years_off": 0,
-                  "distance_meters": 1600,
-                  "created_at": "2026-12-05 08:38:53",
-                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
-                  "game_number": 1
-                },
-                {
-                  "id": "52338186-1240-4487-ba7f-03d0cc0cfea3",
-                  "game_result_id": "c0033138-6ad7-447b-90f2-c00f9a66018b",
-                  "round_number": 3,
-                  "score": 9979,
-                  "years_off": 0,
-                  "distance_meters": 947,
-                  "created_at": "2026-12-05 08:38:53",
-                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
-                  "game_number": 1
-                },
-                {
-                  "id": "94ff1035-8d1a-435a-87b8-dc1cb830348c",
-                  "game_result_id": "c0033138-6ad7-447b-90f2-c00f9a66018b",
-                  "round_number": 4,
-                  "score": 9992,
-                  "years_off": 0,
-                  "distance_meters": 235,
-                  "created_at": "2026-12-05 08:38:53",
-                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
-                  "game_number": 1
-                },
-                {
-                  "id": "08d3e110-39c5-4f1c-b1ba-101e382a6b75",
-                  "game_result_id": "c0033138-6ad7-447b-90f2-c00f9a66018b",
-                  "round_number": 5,
-                  "score": 8447,
-                  "years_off": 8,
-                  "distance_meters": 560,
-                  "created_at": "2026-12-05 08:38:53",
-                  "participant_id": "1055519d-715b-4e13-888e-9107011d9fbb",
-                  "game_number": 1
-                }
-              ]
-            }
-          },
-          "cumulativeGp": {
-            "1": 20,
-            "2": 20
-          },
-          "trend": "same"
-        },
-        {
-          "id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
-          "name": "GBrooklyn",
-          "totalGp": 15,
-          "games": {
-            "1": {
-              "score": 46007,
-              "gp": 15,
-              "bonus": 0,
-              "total": 15,
-              "rank": 4,
-              "rounds": [
-                {
-                  "id": "79459702-86e3-4f51-9195-983ed9082c03",
-                  "game_result_id": "b324b06f-b033-43fa-9956-aac48cd7a0b2",
-                  "round_number": 1,
-                  "score": 9851,
-                  "years_off": 2,
-                  "distance_meters": 484,
-                  "created_at": "2026-12-05 08:36:47",
-                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
-                  "game_number": 1
-                },
-                {
-                  "id": "d9f26666-3341-407a-be29-0fa3713271b6",
-                  "game_result_id": "b324b06f-b033-43fa-9956-aac48cd7a0b2",
-                  "round_number": 2,
-                  "score": 8844,
+                  "score": 8672,
                   "years_off": 5,
-                  "distance_meters": 103000,
-                  "created_at": "2026-12-05 08:36:47",
-                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "distance_meters": 173600,
+                  "created_at": "2026-12-05 08:38:32",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
                   "game_number": 1
                 },
                 {
-                  "id": "24ef0b78-bb3a-45fb-9e71-e6b94ebb6554",
-                  "game_result_id": "b324b06f-b033-43fa-9956-aac48cd7a0b2",
+                  "id": "9e57dfae-a755-46b8-a777-e07b138e9e26",
+                  "game_result_id": "9b34fb91-936b-4bdb-b36b-57f21281f110",
                   "round_number": 3,
-                  "score": 7662,
-                  "years_off": 11,
-                  "distance_meters": 4300,
-                  "created_at": "2026-12-05 08:36:47",
-                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "score": 7939,
+                  "years_off": 10,
+                  "distance_meters": 427,
+                  "created_at": "2026-12-05 08:38:32",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
                   "game_number": 1
                 },
                 {
-                  "id": "02f30190-7f7a-4aab-acda-d2c66393d0db",
-                  "game_result_id": "b324b06f-b033-43fa-9956-aac48cd7a0b2",
+                  "id": "8322437e-4121-4115-8849-7046b7dc3bd4",
+                  "game_result_id": "9b34fb91-936b-4bdb-b36b-57f21281f110",
                   "round_number": 4,
-                  "score": 9959,
+                  "score": 9461,
                   "years_off": 1,
-                  "distance_meters": 183,
-                  "created_at": "2026-12-05 08:36:47",
-                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "distance_meters": 138200,
+                  "created_at": "2026-12-05 08:38:32",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
                   "game_number": 1
                 },
                 {
-                  "id": "45b702cf-d9bd-4c1f-adf4-c544434ae0c7",
-                  "game_result_id": "b324b06f-b033-43fa-9956-aac48cd7a0b2",
+                  "id": "1ed2932f-e169-426c-a2e7-63b6abb42ca2",
+                  "game_result_id": "9b34fb91-936b-4bdb-b36b-57f21281f110",
                   "round_number": 5,
-                  "score": 9691,
-                  "years_off": 3,
-                  "distance_meters": 573,
-                  "created_at": "2026-12-05 08:36:47",
-                  "participant_id": "f77c7e02-9731-47a9-9e3e-99963b1b5caa",
+                  "score": 6251,
+                  "years_off": 19,
+                  "distance_meters": 26600,
+                  "created_at": "2026-12-05 08:38:32",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
                   "game_number": 1
+                }
+              ]
+            },
+            "2": {
+              "score": 41444,
+              "gp": 10,
+              "bonus": 0,
+              "total": 10,
+              "rank": 7,
+              "rounds": [
+                {
+                  "id": "4e9e52d1-98a8-43c2-96a7-b6ebf18c0002",
+                  "game_result_id": "af56aefa-1b25-40e8-a1db-512c54dc7505",
+                  "round_number": 1,
+                  "score": 8627,
+                  "years_off": 4,
+                  "distance_meters": 308800,
+                  "created_at": "2026-12-19 08:52:29",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
+                  "game_number": 2
+                },
+                {
+                  "id": "eab2beec-4c51-4e0d-9624-0a63d6c22683",
+                  "game_result_id": "af56aefa-1b25-40e8-a1db-512c54dc7505",
+                  "round_number": 2,
+                  "score": 5054,
+                  "years_off": 0,
+                  "distance_meters": 6833700,
+                  "created_at": "2026-12-19 08:52:29",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
+                  "game_number": 2
+                },
+                {
+                  "id": "842d454e-1655-4d35-99d4-c33afcfba65a",
+                  "game_result_id": "af56aefa-1b25-40e8-a1db-512c54dc7505",
+                  "round_number": 3,
+                  "score": 9897,
+                  "years_off": 0,
+                  "distance_meters": 11500,
+                  "created_at": "2026-12-19 08:52:29",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
+                  "game_number": 2
+                },
+                {
+                  "id": "d26ccc6d-199c-4361-bf65-54aa8e7db43a",
+                  "game_result_id": "af56aefa-1b25-40e8-a1db-512c54dc7505",
+                  "round_number": 4,
+                  "score": 9940,
+                  "years_off": 0,
+                  "distance_meters": 4900,
+                  "created_at": "2026-12-19 08:52:29",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
+                  "game_number": 2
+                },
+                {
+                  "id": "f6e250c3-c18e-42b4-879e-ea5ad5ccbf08",
+                  "game_result_id": "af56aefa-1b25-40e8-a1db-512c54dc7505",
+                  "round_number": 5,
+                  "score": 7926,
+                  "years_off": 10,
+                  "distance_meters": 1200,
+                  "created_at": "2026-12-19 08:52:29",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
+                  "game_number": 2
+                }
+              ]
+            },
+            "3": {
+              "score": 47476,
+              "gp": 13,
+              "bonus": 0,
+              "total": 13,
+              "rank": 5,
+              "rounds": [
+                {
+                  "id": "02287331-4bd8-4add-90df-0a9844ee7fec",
+                  "game_result_id": "b310aed2-d949-454a-9c7c-6466e667133f",
+                  "round_number": 1,
+                  "score": 9946,
+                  "years_off": 1,
+                  "distance_meters": 886,
+                  "created_at": "2026-12-19 08:56:32",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
+                  "game_number": 3
+                },
+                {
+                  "id": "cacfd389-59a3-47f9-b03b-6375a7ebcca4",
+                  "game_result_id": "b310aed2-d949-454a-9c7c-6466e667133f",
+                  "round_number": 2,
+                  "score": 8868,
+                  "years_off": 6,
+                  "distance_meters": 17000,
+                  "created_at": "2026-12-19 08:56:32",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
+                  "game_number": 3
+                },
+                {
+                  "id": "bbd29258-24da-45c2-9ce2-924843c1a2de",
+                  "game_result_id": "b310aed2-d949-454a-9c7c-6466e667133f",
+                  "round_number": 3,
+                  "score": 8669,
+                  "years_off": 6,
+                  "distance_meters": 72600,
+                  "created_at": "2026-12-19 08:56:32",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
+                  "game_number": 3
+                },
+                {
+                  "id": "14191c86-12eb-40d9-a19a-c678ce2d7bba",
+                  "game_result_id": "b310aed2-d949-454a-9c7c-6466e667133f",
+                  "round_number": 4,
+                  "score": 9999,
+                  "years_off": 0,
+                  "distance_meters": 54,
+                  "created_at": "2026-12-19 08:56:32",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
+                  "game_number": 3
+                },
+                {
+                  "id": "947ffb52-5f5d-4f33-8975-59c778f1df4a",
+                  "game_result_id": "b310aed2-d949-454a-9c7c-6466e667133f",
+                  "round_number": 5,
+                  "score": 9994,
+                  "years_off": 0,
+                  "distance_meters": 181,
+                  "created_at": "2026-12-19 08:56:32",
+                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
+                  "game_number": 3
                 }
               ]
             }
           },
           "cumulativeGp": {
-            "1": 15,
-            "2": 15
+            "1": 9,
+            "2": 19,
+            "3": 32
           },
           "trend": "same"
+        },
+        {
+          "id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+          "name": "nastiakoleso",
+          "totalGp": 31,
+          "games": {
+            "1": {
+              "score": 44124,
+              "gp": 10,
+              "bonus": 0,
+              "total": 10,
+              "rank": 7,
+              "rounds": [
+                {
+                  "id": "f687c54c-e721-4b0d-9596-139312118310",
+                  "game_result_id": "b11085da-7c84-47da-a54a-52c044959e1d",
+                  "round_number": 1,
+                  "score": 7951,
+                  "years_off": 10,
+                  "distance_meters": 18,
+                  "created_at": "2026-12-05 08:36:56",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 1
+                },
+                {
+                  "id": "d0044767-90cb-49a6-becb-fbcf0c8f66f2",
+                  "game_result_id": "b11085da-7c84-47da-a54a-52c044959e1d",
+                  "round_number": 2,
+                  "score": 7171,
+                  "years_off": 10,
+                  "distance_meters": 262600,
+                  "created_at": "2026-12-05 08:36:56",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 1
+                },
+                {
+                  "id": "de3b72ca-5b66-4d2f-a0b8-45b8d68f2134",
+                  "game_result_id": "b11085da-7c84-47da-a54a-52c044959e1d",
+                  "round_number": 3,
+                  "score": 9986,
+                  "years_off": 0,
+                  "distance_meters": 537,
+                  "created_at": "2026-12-05 08:36:56",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 1
+                },
+                {
+                  "id": "c5e0dca2-14d1-4561-a1f0-5726d31857d5",
+                  "game_result_id": "b11085da-7c84-47da-a54a-52c044959e1d",
+                  "round_number": 4,
+                  "score": 9547,
+                  "years_off": 3,
+                  "distance_meters": 22900,
+                  "created_at": "2026-12-05 08:36:56",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 1
+                },
+                {
+                  "id": "2f1cda85-6053-4562-bcee-771ad2ad8f0e",
+                  "game_result_id": "b11085da-7c84-47da-a54a-52c044959e1d",
+                  "round_number": 5,
+                  "score": 9469,
+                  "years_off": 4,
+                  "distance_meters": 1700,
+                  "created_at": "2026-12-05 08:36:56",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 1
+                }
+              ]
+            },
+            "2": {
+              "score": 43263,
+              "gp": 11,
+              "bonus": 0,
+              "total": 11,
+              "rank": 6,
+              "rounds": [
+                {
+                  "id": "b0fcac67-b2e2-4f77-b0e0-1ea91d04f315",
+                  "game_result_id": "643322a8-e4e5-4f16-9e8b-d1eb7c827b21",
+                  "round_number": 1,
+                  "score": 9077,
+                  "years_off": 1,
+                  "distance_meters": 316900,
+                  "created_at": "2026-12-19 08:52:02",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 2
+                },
+                {
+                  "id": "73e4f9a7-51a9-4054-83c5-71f03e25459d",
+                  "game_result_id": "643322a8-e4e5-4f16-9e8b-d1eb7c827b21",
+                  "round_number": 2,
+                  "score": 4636,
+                  "years_off": 20,
+                  "distance_meters": 774200,
+                  "created_at": "2026-12-19 08:52:02",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 2
+                },
+                {
+                  "id": "3f90a924-ce64-4811-8138-ff2542db918f",
+                  "game_result_id": "643322a8-e4e5-4f16-9e8b-d1eb7c827b21",
+                  "round_number": 3,
+                  "score": 9696,
+                  "years_off": 3,
+                  "distance_meters": 315,
+                  "created_at": "2026-12-19 08:52:02",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 2
+                },
+                {
+                  "id": "88f9b48e-afa0-4b6a-9e55-d75aeeb50d38",
+                  "game_result_id": "643322a8-e4e5-4f16-9e8b-d1eb7c827b21",
+                  "round_number": 4,
+                  "score": 9993,
+                  "years_off": 0,
+                  "distance_meters": 198,
+                  "created_at": "2026-12-19 08:52:02",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 2
+                },
+                {
+                  "id": "0a38808e-1ff7-489e-8ed8-5a6e8fbe28c0",
+                  "game_result_id": "643322a8-e4e5-4f16-9e8b-d1eb7c827b21",
+                  "round_number": 5,
+                  "score": 9861,
+                  "years_off": 2,
+                  "distance_meters": 100,
+                  "created_at": "2026-12-19 08:52:02",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 2
+                }
+              ]
+            },
+            "3": {
+              "score": 46002,
+              "gp": 10,
+              "bonus": 0,
+              "total": 10,
+              "rank": 7,
+              "rounds": [
+                {
+                  "id": "a3be869e-1216-43cb-8b4d-2f870c0cf695",
+                  "game_result_id": "c2e48a5c-eabe-4517-9943-0856e7396f65",
+                  "round_number": 1,
+                  "score": 8108,
+                  "years_off": 9,
+                  "distance_meters": 9600,
+                  "created_at": "2026-12-19 08:56:18",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 3
+                },
+                {
+                  "id": "95f63346-75e9-43b2-ae6d-243d248141e7",
+                  "game_result_id": "c2e48a5c-eabe-4517-9943-0856e7396f65",
+                  "round_number": 2,
+                  "score": 9760,
+                  "years_off": 1,
+                  "distance_meters": 34500,
+                  "created_at": "2026-12-19 08:56:18",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 3
+                },
+                {
+                  "id": "7625b79b-a6ed-4585-a7f9-08088cdb52d8",
+                  "game_result_id": "c2e48a5c-eabe-4517-9943-0856e7396f65",
+                  "round_number": 3,
+                  "score": 8669,
+                  "years_off": 6,
+                  "distance_meters": 72600,
+                  "created_at": "2026-12-19 08:56:18",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 3
+                },
+                {
+                  "id": "7bb7a7ca-1d2d-4ce7-a518-6a049a82eda7",
+                  "game_result_id": "c2e48a5c-eabe-4517-9943-0856e7396f65",
+                  "round_number": 4,
+                  "score": 9975,
+                  "years_off": 0,
+                  "distance_meters": 1200,
+                  "created_at": "2026-12-19 08:56:18",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 3
+                },
+                {
+                  "id": "ad855769-d5bf-4270-9922-d2be381bbad8",
+                  "game_result_id": "c2e48a5c-eabe-4517-9943-0856e7396f65",
+                  "round_number": 5,
+                  "score": 9490,
+                  "years_off": 4,
+                  "distance_meters": 330,
+                  "created_at": "2026-12-19 08:56:18",
+                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
+                  "game_number": 3
+                }
+              ]
+            }
+          },
+          "cumulativeGp": {
+            "1": 10,
+            "2": 21,
+            "3": 31
+          },
+          "trend": "down"
         },
         {
           "id": "686cbdd1-ac18-4104-904a-4e52ab1fbda5",
@@ -399,311 +1615,8 @@
           },
           "cumulativeGp": {
             "1": 13,
-            "2": 13
-          },
-          "trend": "same"
-        },
-        {
-          "id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
-          "name": "n_pikhovkin",
-          "totalGp": 11,
-          "games": {
-            "1": {
-              "score": 44407,
-              "gp": 11,
-              "bonus": 0,
-              "total": 11,
-              "rank": 6,
-              "rounds": [
-                {
-                  "id": "b8cebbb7-4412-4f16-ae1b-66bb9655b4d1",
-                  "game_result_id": "7f0f700f-cfc7-47c5-91e7-0d11bb8e9233",
-                  "round_number": 1,
-                  "score": 7702,
-                  "years_off": 11,
-                  "distance_meters": 554,
-                  "created_at": "2026-12-05 08:37:09",
-                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
-                  "game_number": 1
-                },
-                {
-                  "id": "aa453f7d-d91d-4ae4-af06-c413729bc6fe",
-                  "game_result_id": "7f0f700f-cfc7-47c5-91e7-0d11bb8e9233",
-                  "round_number": 2,
-                  "score": 8685,
-                  "years_off": 5,
-                  "distance_meters": 167900,
-                  "created_at": "2026-12-05 08:37:09",
-                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
-                  "game_number": 1
-                },
-                {
-                  "id": "56ba9089-0b0b-4d61-a412-a1aed3cb93d8",
-                  "game_result_id": "7f0f700f-cfc7-47c5-91e7-0d11bb8e9233",
-                  "round_number": 3,
-                  "score": 9465,
-                  "years_off": 4,
-                  "distance_meters": 2000,
-                  "created_at": "2026-12-05 08:37:09",
-                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
-                  "game_number": 1
-                },
-                {
-                  "id": "ab526c08-091b-4016-b4fa-1e7ac4efc8bb",
-                  "game_result_id": "7f0f700f-cfc7-47c5-91e7-0d11bb8e9233",
-                  "round_number": 4,
-                  "score": 9839,
-                  "years_off": 0,
-                  "distance_meters": 23400,
-                  "created_at": "2026-12-05 08:37:09",
-                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
-                  "game_number": 1
-                },
-                {
-                  "id": "05b365d0-a66e-42ec-8dad-4dbc9670e5db",
-                  "game_result_id": "7f0f700f-cfc7-47c5-91e7-0d11bb8e9233",
-                  "round_number": 5,
-                  "score": 8716,
-                  "years_off": 7,
-                  "distance_meters": 546,
-                  "created_at": "2026-12-05 08:37:09",
-                  "participant_id": "e1fa06ea-2922-4bfa-9030-1c71587541ba",
-                  "game_number": 1
-                }
-              ]
-            }
-          },
-          "cumulativeGp": {
-            "1": 11,
-            "2": 11
-          },
-          "trend": "same"
-        },
-        {
-          "id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
-          "name": "nastiakoleso",
-          "totalGp": 10,
-          "games": {
-            "1": {
-              "score": 44124,
-              "gp": 10,
-              "bonus": 0,
-              "total": 10,
-              "rank": 7,
-              "rounds": [
-                {
-                  "id": "f687c54c-e721-4b0d-9596-139312118310",
-                  "game_result_id": "b11085da-7c84-47da-a54a-52c044959e1d",
-                  "round_number": 1,
-                  "score": 7951,
-                  "years_off": 10,
-                  "distance_meters": 18,
-                  "created_at": "2026-12-05 08:36:56",
-                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
-                  "game_number": 1
-                },
-                {
-                  "id": "d0044767-90cb-49a6-becb-fbcf0c8f66f2",
-                  "game_result_id": "b11085da-7c84-47da-a54a-52c044959e1d",
-                  "round_number": 2,
-                  "score": 7171,
-                  "years_off": 10,
-                  "distance_meters": 262600,
-                  "created_at": "2026-12-05 08:36:56",
-                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
-                  "game_number": 1
-                },
-                {
-                  "id": "de3b72ca-5b66-4d2f-a0b8-45b8d68f2134",
-                  "game_result_id": "b11085da-7c84-47da-a54a-52c044959e1d",
-                  "round_number": 3,
-                  "score": 9986,
-                  "years_off": 0,
-                  "distance_meters": 537,
-                  "created_at": "2026-12-05 08:36:56",
-                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
-                  "game_number": 1
-                },
-                {
-                  "id": "c5e0dca2-14d1-4561-a1f0-5726d31857d5",
-                  "game_result_id": "b11085da-7c84-47da-a54a-52c044959e1d",
-                  "round_number": 4,
-                  "score": 9547,
-                  "years_off": 3,
-                  "distance_meters": 22900,
-                  "created_at": "2026-12-05 08:36:56",
-                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
-                  "game_number": 1
-                },
-                {
-                  "id": "2f1cda85-6053-4562-bcee-771ad2ad8f0e",
-                  "game_result_id": "b11085da-7c84-47da-a54a-52c044959e1d",
-                  "round_number": 5,
-                  "score": 9469,
-                  "years_off": 4,
-                  "distance_meters": 1700,
-                  "created_at": "2026-12-05 08:36:56",
-                  "participant_id": "5f0c6d84-5e7e-4ec5-a244-a405fcc705d2",
-                  "game_number": 1
-                }
-              ]
-            }
-          },
-          "cumulativeGp": {
-            "1": 10,
-            "2": 10
-          },
-          "trend": "same"
-        },
-        {
-          "id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
-          "name": "gospodinmir",
-          "totalGp": 9,
-          "games": {
-            "1": {
-              "score": 41315,
-              "gp": 9,
-              "bonus": 0,
-              "total": 9,
-              "rank": 8,
-              "rounds": [
-                {
-                  "id": "de9f48d4-9d27-41c5-80ee-0f40aea5ca50",
-                  "game_result_id": "9b34fb91-936b-4bdb-b36b-57f21281f110",
-                  "round_number": 1,
-                  "score": 8992,
-                  "years_off": 6,
-                  "distance_meters": 227,
-                  "created_at": "2026-12-05 08:38:32",
-                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
-                  "game_number": 1
-                },
-                {
-                  "id": "0ed13e05-a5e7-48a3-b1b6-23d8754a5d50",
-                  "game_result_id": "9b34fb91-936b-4bdb-b36b-57f21281f110",
-                  "round_number": 2,
-                  "score": 8672,
-                  "years_off": 5,
-                  "distance_meters": 173600,
-                  "created_at": "2026-12-05 08:38:32",
-                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
-                  "game_number": 1
-                },
-                {
-                  "id": "9e57dfae-a755-46b8-a777-e07b138e9e26",
-                  "game_result_id": "9b34fb91-936b-4bdb-b36b-57f21281f110",
-                  "round_number": 3,
-                  "score": 7939,
-                  "years_off": 10,
-                  "distance_meters": 427,
-                  "created_at": "2026-12-05 08:38:32",
-                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
-                  "game_number": 1
-                },
-                {
-                  "id": "8322437e-4121-4115-8849-7046b7dc3bd4",
-                  "game_result_id": "9b34fb91-936b-4bdb-b36b-57f21281f110",
-                  "round_number": 4,
-                  "score": 9461,
-                  "years_off": 1,
-                  "distance_meters": 138200,
-                  "created_at": "2026-12-05 08:38:32",
-                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
-                  "game_number": 1
-                },
-                {
-                  "id": "1ed2932f-e169-426c-a2e7-63b6abb42ca2",
-                  "game_result_id": "9b34fb91-936b-4bdb-b36b-57f21281f110",
-                  "round_number": 5,
-                  "score": 6251,
-                  "years_off": 19,
-                  "distance_meters": 26600,
-                  "created_at": "2026-12-05 08:38:32",
-                  "participant_id": "6d0c84a2-e2aa-4f03-9ba6-b6a1bdbe9720",
-                  "game_number": 1
-                }
-              ]
-            }
-          },
-          "cumulativeGp": {
-            "1": 9,
-            "2": 9
-          },
-          "trend": "same"
-        },
-        {
-          "id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
-          "name": "tudvasov",
-          "totalGp": 8,
-          "games": {
-            "1": {
-              "score": 37809,
-              "gp": 8,
-              "bonus": 0,
-              "total": 8,
-              "rank": 9,
-              "rounds": [
-                {
-                  "id": "6ab1bf4c-4f6f-47b9-a4be-3f691b253731",
-                  "game_result_id": "c4d144df-0d60-4c36-9c89-c5f53fbae111",
-                  "round_number": 1,
-                  "score": 8970,
-                  "years_off": 6,
-                  "distance_meters": 1700,
-                  "created_at": "2026-12-05 08:39:08",
-                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
-                  "game_number": 1
-                },
-                {
-                  "id": "fec147d7-be78-4311-8c21-321f0b789936",
-                  "game_result_id": "c4d144df-0d60-4c36-9c89-c5f53fbae111",
-                  "round_number": 2,
-                  "score": 6176,
-                  "years_off": 15,
-                  "distance_meters": 260000,
-                  "created_at": "2026-12-05 08:39:08",
-                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
-                  "game_number": 1
-                },
-                {
-                  "id": "3637361b-325a-4f2b-8686-632025a87111",
-                  "game_result_id": "c4d144df-0d60-4c36-9c89-c5f53fbae111",
-                  "round_number": 3,
-                  "score": 3009,
-                  "years_off": 10,
-                  "distance_meters": 6757300,
-                  "created_at": "2026-12-05 08:39:08",
-                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
-                  "game_number": 1
-                },
-                {
-                  "id": "e1b19b35-4014-4c15-9164-11b72609fa2a",
-                  "game_result_id": "c4d144df-0d60-4c36-9c89-c5f53fbae111",
-                  "round_number": 4,
-                  "score": 9815,
-                  "years_off": 2,
-                  "distance_meters": 3600,
-                  "created_at": "2026-12-05 08:39:08",
-                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
-                  "game_number": 1
-                },
-                {
-                  "id": "f96288a2-6c0e-4eed-9af1-bed3ccb0168b",
-                  "game_result_id": "c4d144df-0d60-4c36-9c89-c5f53fbae111",
-                  "round_number": 5,
-                  "score": 9839,
-                  "years_off": 2,
-                  "distance_meters": 1300,
-                  "created_at": "2026-12-05 08:39:08",
-                  "participant_id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
-                  "game_number": 1
-                }
-              ]
-            }
-          },
-          "cumulativeGp": {
-            "1": 8,
-            "2": 8
+            "2": 13,
+            "3": 13
           },
           "trend": "same"
         }
@@ -711,40 +1624,40 @@
       "analytics": {
         "cup": {
           "chiefGeographer": {
-            "id": "1055519d-715b-4e13-888e-9107011d9fbb",
-            "name": "axnklv",
-            "avgDist": 888.4,
-            "avgYears": 2,
-            "variance": null,
-            "scoresCount": 1
+            "id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+            "name": "svv1997",
+            "avgDist": 34568.4,
+            "avgYears": 1,
+            "variance": 370331.5555555555,
+            "scoresCount": 3
           },
           "keeperOfEpochs": {
-            "id": "1055519d-715b-4e13-888e-9107011d9fbb",
-            "name": "axnklv",
-            "avgDist": 888.4,
-            "avgYears": 2,
-            "variance": null,
-            "scoresCount": 1
+            "id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+            "name": "svv1997",
+            "avgDist": 34568.4,
+            "avgYears": 1,
+            "variance": 370331.5555555555,
+            "scoresCount": 3
           },
           "ironclad": {
-            "id": "71f47829-990d-449f-a0e0-4ff88d0c7efc",
-            "name": "yarbabin",
-            "avgDist": 88038.7,
-            "avgYears": 3.1,
-            "variance": 723350.25,
-            "scoresCount": 2
+            "id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+            "name": "svv1997",
+            "avgDist": 34568.4,
+            "avgYears": 1,
+            "variance": 370331.5555555555,
+            "scoresCount": 3
           },
           "rollercoaster": {
-            "id": "71f47829-990d-449f-a0e0-4ff88d0c7efc",
-            "name": "yarbabin",
-            "avgDist": 88038.7,
-            "avgYears": 3.1,
-            "variance": 723350.25,
-            "scoresCount": 2
+            "id": "37d68e6c-73c0-4c48-b75e-0a85e8ee7e5b",
+            "name": "tudvasov",
+            "avgDist": 555066.8666666667,
+            "avgYears": 6,
+            "variance": 20596381.555555556,
+            "scoresCount": 3
           },
           "comebacker": null,
-          "disasterScaleKm": 9473.918,
-          "timeTravelYears": 215,
+          "disasterScaleKm": 22655.187,
+          "timeTravelYears": 442,
           "needsWork": "years",
           "gotSmarter": true
         },
@@ -772,13 +1685,29 @@
               "distance": 64517.6
             },
             "iLivedHere": {
-              "id": "71f47829-990d-449f-a0e0-4ff88d0c7efc",
-              "name": "yarbabin",
-              "avgYears": 4
+              "id": "1055519d-715b-4e13-888e-9107011d9fbb",
+              "name": "axnklv",
+              "avgYears": 2.4
+            },
+            "stuckInTextures": {
+              "round": "2",
+              "avgScore": 7216.571428571428
+            }
+          },
+          "3": {
+            "iWasHere": {
+              "id": "1055519d-715b-4e13-888e-9107011d9fbb",
+              "name": "axnklv",
+              "distance": 16189.2
+            },
+            "iLivedHere": {
+              "id": "ab3bc934-8a89-4365-a34a-796a8b5bf762",
+              "name": "svv1997",
+              "avgYears": 1
             },
             "stuckInTextures": {
               "round": "3",
-              "avgScore": 7108
+              "avgScore": 8988.375
             }
           }
         }
@@ -795,7 +1724,7 @@
         {
           "id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
           "name": "jvkukushkina",
-          "totalGp": 25,
+          "totalGp": 75,
           "games": {
             "1": {
               "score": 43364,
@@ -860,11 +1789,579 @@
                   "game_number": 1
                 }
               ]
+            },
+            "2": {
+              "score": 37653,
+              "gp": 25,
+              "bonus": 0,
+              "total": 25,
+              "rank": 1,
+              "rounds": [
+                {
+                  "id": "c9b8892e-3db0-4356-bbbb-1f1b2fa257a5",
+                  "game_result_id": "d02deab3-22a8-43e6-9ef7-731486ca8470",
+                  "round_number": 1,
+                  "score": 7248,
+                  "years_off": 2,
+                  "distance_meters": 1431,
+                  "created_at": "2026-12-19 08:52:15",
+                  "participant_id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+                  "game_number": 2
+                },
+                {
+                  "id": "ff695910-8b05-4d8b-9cc6-1c0fb8121980",
+                  "game_result_id": "d02deab3-22a8-43e6-9ef7-731486ca8470",
+                  "round_number": 2,
+                  "score": 7039,
+                  "years_off": 7,
+                  "distance_meters": 776300,
+                  "created_at": "2026-12-19 08:52:15",
+                  "participant_id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+                  "game_number": 2
+                },
+                {
+                  "id": "0cdb3e9f-4ccf-417a-9dfb-b79a5ba775d0",
+                  "game_result_id": "d02deab3-22a8-43e6-9ef7-731486ca8470",
+                  "round_number": 3,
+                  "score": 4950,
+                  "years_off": 4,
+                  "distance_meters": 4114000,
+                  "created_at": "2026-12-19 08:52:15",
+                  "participant_id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+                  "game_number": 2
+                },
+                {
+                  "id": "77444b78-ad95-4591-ade5-7f083bbbb8ba",
+                  "game_result_id": "d02deab3-22a8-43e6-9ef7-731486ca8470",
+                  "round_number": 4,
+                  "score": 8719,
+                  "years_off": 7,
+                  "distance_meters": 424000,
+                  "created_at": "2026-12-19 08:52:15",
+                  "participant_id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+                  "game_number": 2
+                },
+                {
+                  "id": "ccf1aaea-2d4a-4440-b6af-c956a6a19e59",
+                  "game_result_id": "d02deab3-22a8-43e6-9ef7-731486ca8470",
+                  "round_number": 5,
+                  "score": 9697,
+                  "years_off": 3,
+                  "distance_meters": 273000,
+                  "created_at": "2026-12-19 08:52:15",
+                  "participant_id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+                  "game_number": 2
+                }
+              ]
+            },
+            "3": {
+              "score": 46814,
+              "gp": 25,
+              "bonus": 0,
+              "total": 25,
+              "rank": 1,
+              "rounds": [
+                {
+                  "id": "70c7828b-d270-48ab-9359-8552e283ee4b",
+                  "game_result_id": "df8ef92e-ff68-49d8-828e-66b84f0556f4",
+                  "round_number": 1,
+                  "score": 9847,
+                  "years_off": 1,
+                  "distance_meters": 14300,
+                  "created_at": "2026-12-19 08:55:31",
+                  "participant_id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+                  "game_number": 3
+                },
+                {
+                  "id": "c161abc2-7336-4dab-84f9-98bb2101535a",
+                  "game_result_id": "df8ef92e-ff68-49d8-828e-66b84f0556f4",
+                  "round_number": 2,
+                  "score": 7509,
+                  "years_off": 11,
+                  "distance_meters": 35080,
+                  "created_at": "2026-12-19 08:55:31",
+                  "participant_id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+                  "game_number": 3
+                },
+                {
+                  "id": "1c00bcc3-bc1b-4819-a1f0-9545dbbe5b52",
+                  "game_result_id": "df8ef92e-ff68-49d8-828e-66b84f0556f4",
+                  "round_number": 3,
+                  "score": 9535,
+                  "years_off": 2,
+                  "distance_meters": 72260,
+                  "created_at": "2026-12-19 08:55:31",
+                  "participant_id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+                  "game_number": 3
+                },
+                {
+                  "id": "2afdc021-2841-4e1e-8763-0827cbe962e4",
+                  "game_result_id": "df8ef92e-ff68-49d8-828e-66b84f0556f4",
+                  "round_number": 4,
+                  "score": 9999,
+                  "years_off": 0,
+                  "distance_meters": 60,
+                  "created_at": "2026-12-19 08:55:31",
+                  "participant_id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+                  "game_number": 3
+                },
+                {
+                  "id": "4fcc8026-0d6f-4cf5-b72f-62fcbb44d179",
+                  "game_result_id": "df8ef92e-ff68-49d8-828e-66b84f0556f4",
+                  "round_number": 5,
+                  "score": 9924,
+                  "years_off": 1,
+                  "distance_meters": 2735,
+                  "created_at": "2026-12-19 08:55:31",
+                  "participant_id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+                  "game_number": 3
+                }
+              ]
             }
           },
           "cumulativeGp": {
             "1": 25,
-            "2": 25
+            "2": 50,
+            "3": 75
+          },
+          "trend": "same"
+        },
+        {
+          "id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+          "name": "qocjvjskaj",
+          "totalGp": 55,
+          "games": {
+            "1": {
+              "score": 37395,
+              "gp": 15,
+              "bonus": 0,
+              "total": 15,
+              "rank": 4,
+              "rounds": [
+                {
+                  "id": "a8b41075-211e-4575-8815-00bb45e83b0a",
+                  "game_result_id": "04580ac3-91b8-4851-9d9c-06bb423a2d5a",
+                  "round_number": 1,
+                  "score": 7019,
+                  "years_off": 14,
+                  "distance_meters": 10700,
+                  "created_at": "2026-12-05 08:38:02",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 1
+                },
+                {
+                  "id": "94624703-3f12-4bc8-a0db-f05f28e79bf2",
+                  "game_result_id": "04580ac3-91b8-4851-9d9c-06bb423a2d5a",
+                  "round_number": 2,
+                  "score": 6515,
+                  "years_off": 11,
+                  "distance_meters": 484700,
+                  "created_at": "2026-12-05 08:38:02",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 1
+                },
+                {
+                  "id": "3aee3dfa-d445-427a-80be-aaa96eab9385",
+                  "game_result_id": "04580ac3-91b8-4851-9d9c-06bb423a2d5a",
+                  "round_number": 3,
+                  "score": 9905,
+                  "years_off": 1,
+                  "distance_meters": 5000,
+                  "created_at": "2026-12-05 08:38:02",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 1
+                },
+                {
+                  "id": "6fadbf5a-0718-4212-b051-ca810bff450a",
+                  "game_result_id": "04580ac3-91b8-4851-9d9c-06bb423a2d5a",
+                  "round_number": 4,
+                  "score": 5581,
+                  "years_off": 21,
+                  "distance_meters": 201300,
+                  "created_at": "2026-12-05 08:38:02",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 1
+                },
+                {
+                  "id": "bcabe52f-6832-4cbd-a981-2bb593d89b85",
+                  "game_result_id": "04580ac3-91b8-4851-9d9c-06bb423a2d5a",
+                  "round_number": 5,
+                  "score": 8375,
+                  "years_off": 8,
+                  "distance_meters": 8800,
+                  "created_at": "2026-12-05 08:38:02",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 1
+                }
+              ]
+            },
+            "2": {
+              "score": 37041,
+              "gp": 20,
+              "bonus": 0,
+              "total": 20,
+              "rank": 2,
+              "rounds": [
+                {
+                  "id": "3e98d909-506a-4c1b-a3c0-74ca2629c99d",
+                  "game_result_id": "a43ceeb4-8198-4f69-a579-25e0076eb1c7",
+                  "round_number": 1,
+                  "score": 8725,
+                  "years_off": 3,
+                  "distance_meters": 364200,
+                  "created_at": "2026-12-19 08:53:27",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 2
+                },
+                {
+                  "id": "6e0f9032-8935-4d4c-bea6-24247492affd",
+                  "game_result_id": "a43ceeb4-8198-4f69-a579-25e0076eb1c7",
+                  "round_number": 2,
+                  "score": 7541,
+                  "years_off": 5,
+                  "distance_meters": 793300,
+                  "created_at": "2026-12-19 08:53:27",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 2
+                },
+                {
+                  "id": "f5232752-90c1-4a22-8f27-3766f7ccab17",
+                  "game_result_id": "a43ceeb4-8198-4f69-a579-25e0076eb1c7",
+                  "round_number": 3,
+                  "score": 6486,
+                  "years_off": 9,
+                  "distance_meters": 790400,
+                  "created_at": "2026-12-19 08:53:27",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 2
+                },
+                {
+                  "id": "16f14b0b-37c9-4350-b052-67f793af383d",
+                  "game_result_id": "a43ceeb4-8198-4f69-a579-25e0076eb1c7",
+                  "round_number": 4,
+                  "score": 5372,
+                  "years_off": 39,
+                  "distance_meters": 4800,
+                  "created_at": "2026-12-19 08:53:27",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 2
+                },
+                {
+                  "id": "36eaa449-2783-4559-a9a7-9c604a855e57",
+                  "game_result_id": "a43ceeb4-8198-4f69-a579-25e0076eb1c7",
+                  "round_number": 5,
+                  "score": 8917,
+                  "years_off": 6,
+                  "distance_meters": 8100,
+                  "created_at": "2026-12-19 08:53:27",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 2
+                }
+              ]
+            },
+            "3": {
+              "score": 44793,
+              "gp": 20,
+              "bonus": 0,
+              "total": 20,
+              "rank": 2,
+              "rounds": [
+                {
+                  "id": "0126e5de-d419-4245-83db-b4510993d5ec",
+                  "game_result_id": "8856305c-6e35-4c63-8c5e-c5f4d73ebe51",
+                  "round_number": 1,
+                  "score": 9801,
+                  "years_off": 2,
+                  "distance_meters": 5400,
+                  "created_at": "2026-12-19 08:54:00",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 3
+                },
+                {
+                  "id": "e9468f42-7642-4b4b-83ef-b3d0e338618e",
+                  "game_result_id": "8856305c-6e35-4c63-8c5e-c5f4d73ebe51",
+                  "round_number": 2,
+                  "score": 9591,
+                  "years_off": 1,
+                  "distance_meters": 88100,
+                  "created_at": "2026-12-19 08:54:00",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 3
+                },
+                {
+                  "id": "f7ad035c-2b62-4ec8-a428-a54551278d70",
+                  "game_result_id": "8856305c-6e35-4c63-8c5e-c5f4d73ebe51",
+                  "round_number": 3,
+                  "score": 5577,
+                  "years_off": 17,
+                  "distance_meters": 420300,
+                  "created_at": "2026-12-19 08:54:00",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 3
+                },
+                {
+                  "id": "c3aa8e58-6b3f-4b3c-8e6b-4eecbdc32de5",
+                  "game_result_id": "8856305c-6e35-4c63-8c5e-c5f4d73ebe51",
+                  "round_number": 4,
+                  "score": 9963,
+                  "years_off": 0,
+                  "distance_meters": 2300,
+                  "created_at": "2026-12-19 08:54:00",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 3
+                },
+                {
+                  "id": "9af31ec1-fb65-4c07-991d-83c93bc1ff65",
+                  "game_result_id": "8856305c-6e35-4c63-8c5e-c5f4d73ebe51",
+                  "round_number": 5,
+                  "score": 9861,
+                  "years_off": 2,
+                  "distance_meters": 119,
+                  "created_at": "2026-12-19 08:54:00",
+                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+                  "game_number": 3
+                }
+              ]
+            }
+          },
+          "cumulativeGp": {
+            "1": 15,
+            "2": 35,
+            "3": 55
+          },
+          "trend": "same"
+        },
+        {
+          "id": "4a1e4c19-6325-4951-b153-193f9f57606b",
+          "name": "cyberpunkych",
+          "totalGp": 45,
+          "games": {
+            "1": {
+              "score": 34371,
+              "gp": 13,
+              "bonus": 0,
+              "total": 13,
+              "rank": 5,
+              "rounds": []
+            },
+            "2": {
+              "score": 31325,
+              "gp": 15,
+              "bonus": 0,
+              "total": 15,
+              "rank": 4,
+              "rounds": [
+                {
+                  "id": "bcfd9c22-9598-4e66-a42b-c64274136477",
+                  "game_result_id": "e39cbd02-f12c-45aa-ac7a-57cd2032cbc2",
+                  "round_number": 1,
+                  "score": 7571,
+                  "years_off": 8,
+                  "distance_meters": 317700,
+                  "created_at": "2026-12-19 08:53:16",
+                  "participant_id": "4a1e4c19-6325-4951-b153-193f9f57606b",
+                  "game_number": 2
+                },
+                {
+                  "id": "68e53884-7ffd-4213-ab2f-a657142cfe3f",
+                  "game_result_id": "e39cbd02-f12c-45aa-ac7a-57cd2032cbc2",
+                  "round_number": 2,
+                  "score": 1376,
+                  "years_off": 20,
+                  "distance_meters": 6886200,
+                  "created_at": "2026-12-19 08:53:16",
+                  "participant_id": "4a1e4c19-6325-4951-b153-193f9f57606b",
+                  "game_number": 2
+                },
+                {
+                  "id": "c9e4d9a0-df58-4e83-bd03-1e3d38986283",
+                  "game_result_id": "e39cbd02-f12c-45aa-ac7a-57cd2032cbc2",
+                  "round_number": 3,
+                  "score": 8148,
+                  "years_off": 9,
+                  "distance_meters": 3800,
+                  "created_at": "2026-12-19 08:53:16",
+                  "participant_id": "4a1e4c19-6325-4951-b153-193f9f57606b",
+                  "game_number": 2
+                },
+                {
+                  "id": "bcc02bbb-1bfa-4c9b-a122-666995889bde",
+                  "game_result_id": "e39cbd02-f12c-45aa-ac7a-57cd2032cbc2",
+                  "round_number": 4,
+                  "score": 9968,
+                  "years_off": 0,
+                  "distance_meters": 1800,
+                  "created_at": "2026-12-19 08:53:16",
+                  "participant_id": "4a1e4c19-6325-4951-b153-193f9f57606b",
+                  "game_number": 2
+                },
+                {
+                  "id": "9be6898f-f610-49d1-9ee9-b0f33140eee7",
+                  "game_result_id": "e39cbd02-f12c-45aa-ac7a-57cd2032cbc2",
+                  "round_number": 5,
+                  "score": 4262,
+                  "years_off": 5,
+                  "distance_meters": 10239600,
+                  "created_at": "2026-12-19 08:53:16",
+                  "participant_id": "4a1e4c19-6325-4951-b153-193f9f57606b",
+                  "game_number": 2
+                }
+              ]
+            },
+            "3": {
+              "score": 44631,
+              "gp": 17,
+              "bonus": 0,
+              "total": 17,
+              "rank": 3,
+              "rounds": []
+            }
+          },
+          "cumulativeGp": {
+            "1": 13,
+            "2": 28,
+            "3": 45
+          },
+          "trend": "same"
+        },
+        {
+          "id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
+          "name": "kirik_wow",
+          "totalGp": 28,
+          "games": {
+            "1": {
+              "score": 26239,
+              "gp": 11,
+              "bonus": 0,
+              "total": 11,
+              "rank": 6,
+              "rounds": [
+                {
+                  "id": "fb2fac7e-3f9a-4e9f-9bf5-a49767a47d45",
+                  "game_result_id": "dbb152d6-ca33-44c7-b193-6437cf5579e1",
+                  "round_number": 1,
+                  "score": 6932,
+                  "years_off": 15,
+                  "distance_meters": 831,
+                  "created_at": "2026-12-05 08:37:33",
+                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
+                  "game_number": 1
+                },
+                {
+                  "id": "e679e3d1-9c53-4c15-b616-55df3d09fa74",
+                  "game_result_id": "dbb152d6-ca33-44c7-b193-6437cf5579e1",
+                  "round_number": 2,
+                  "score": 5451,
+                  "years_off": 8,
+                  "distance_meters": 1769400,
+                  "created_at": "2026-12-05 08:37:33",
+                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
+                  "game_number": 1
+                },
+                {
+                  "id": "885aaaa9-a06d-4daa-8d1f-f11a8f3d1f31",
+                  "game_result_id": "dbb152d6-ca33-44c7-b193-6437cf5579e1",
+                  "round_number": 3,
+                  "score": 5426,
+                  "years_off": 37,
+                  "distance_meters": 3600,
+                  "created_at": "2026-12-05 08:37:33",
+                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
+                  "game_number": 1
+                },
+                {
+                  "id": "fef9bcff-d41b-41bc-8150-fef4d1cd9b3b",
+                  "game_result_id": "dbb152d6-ca33-44c7-b193-6437cf5579e1",
+                  "round_number": 4,
+                  "score": 1585,
+                  "years_off": 19,
+                  "distance_meters": 5524900,
+                  "created_at": "2026-12-05 08:37:33",
+                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
+                  "game_number": 1
+                },
+                {
+                  "id": "c5aca21c-f525-4311-a702-26df920ace1a",
+                  "game_result_id": "dbb152d6-ca33-44c7-b193-6437cf5579e1",
+                  "round_number": 5,
+                  "score": 6845,
+                  "years_off": 15,
+                  "distance_meters": 12100,
+                  "created_at": "2026-12-05 08:37:33",
+                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
+                  "game_number": 1
+                }
+              ]
+            },
+            "2": {
+              "score": 36434,
+              "gp": 17,
+              "bonus": 0,
+              "total": 17,
+              "rank": 3,
+              "rounds": [
+                {
+                  "id": "6c76ad05-b395-4e49-9ef5-32ea0373a586",
+                  "game_result_id": "d0c73b95-3ed0-4b9d-9897-0ff3b642f8a6",
+                  "round_number": 1,
+                  "score": 5433,
+                  "years_off": 20,
+                  "distance_meters": 317700,
+                  "created_at": "2026-12-19 08:52:40",
+                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
+                  "game_number": 2
+                },
+                {
+                  "id": "61abf0cc-c4ac-4130-a580-a4c4a16e7e63",
+                  "game_result_id": "d0c73b95-3ed0-4b9d-9897-0ff3b642f8a6",
+                  "round_number": 2,
+                  "score": 7812,
+                  "years_off": 4,
+                  "distance_meters": 773900,
+                  "created_at": "2026-12-19 08:52:40",
+                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
+                  "game_number": 2
+                },
+                {
+                  "id": "310c6e06-beb5-4828-8a1d-a1983f9f8ee2",
+                  "game_result_id": "d0c73b95-3ed0-4b9d-9897-0ff3b642f8a6",
+                  "round_number": 3,
+                  "score": 8485,
+                  "years_off": 2,
+                  "distance_meters": 586700,
+                  "created_at": "2026-12-19 08:52:40",
+                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
+                  "game_number": 2
+                },
+                {
+                  "id": "02fa7da6-266a-4a6d-a65e-7a22ca841656",
+                  "game_result_id": "d0c73b95-3ed0-4b9d-9897-0ff3b642f8a6",
+                  "round_number": 4,
+                  "score": 9996,
+                  "years_off": 0,
+                  "distance_meters": 120,
+                  "created_at": "2026-12-19 08:52:40",
+                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
+                  "game_number": 2
+                },
+                {
+                  "id": "64c4dac5-9a54-4d7f-bdb4-6debd16f7a96",
+                  "game_result_id": "d0c73b95-3ed0-4b9d-9897-0ff3b642f8a6",
+                  "round_number": 5,
+                  "score": 4708,
+                  "years_off": 3,
+                  "distance_meters": 10238800,
+                  "created_at": "2026-12-19 08:52:40",
+                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
+                  "game_number": 2
+                }
+              ]
+            }
+          },
+          "cumulativeGp": {
+            "1": 11,
+            "2": 28,
+            "3": 28
           },
           "trend": "same"
         },
@@ -940,7 +2437,8 @@
           },
           "cumulativeGp": {
             "1": 20,
-            "2": 20
+            "2": 20,
+            "3": 20
           },
           "trend": "same"
         },
@@ -1016,179 +2514,8 @@
           },
           "cumulativeGp": {
             "1": 17,
-            "2": 17
-          },
-          "trend": "same"
-        },
-        {
-          "id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
-          "name": "qocjvjskaj",
-          "totalGp": 15,
-          "games": {
-            "1": {
-              "score": 37395,
-              "gp": 15,
-              "bonus": 0,
-              "total": 15,
-              "rank": 4,
-              "rounds": [
-                {
-                  "id": "a8b41075-211e-4575-8815-00bb45e83b0a",
-                  "game_result_id": "04580ac3-91b8-4851-9d9c-06bb423a2d5a",
-                  "round_number": 1,
-                  "score": 7019,
-                  "years_off": 14,
-                  "distance_meters": 10700,
-                  "created_at": "2026-12-05 08:38:02",
-                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
-                  "game_number": 1
-                },
-                {
-                  "id": "94624703-3f12-4bc8-a0db-f05f28e79bf2",
-                  "game_result_id": "04580ac3-91b8-4851-9d9c-06bb423a2d5a",
-                  "round_number": 2,
-                  "score": 6515,
-                  "years_off": 11,
-                  "distance_meters": 484700,
-                  "created_at": "2026-12-05 08:38:02",
-                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
-                  "game_number": 1
-                },
-                {
-                  "id": "3aee3dfa-d445-427a-80be-aaa96eab9385",
-                  "game_result_id": "04580ac3-91b8-4851-9d9c-06bb423a2d5a",
-                  "round_number": 3,
-                  "score": 9905,
-                  "years_off": 1,
-                  "distance_meters": 5000,
-                  "created_at": "2026-12-05 08:38:02",
-                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
-                  "game_number": 1
-                },
-                {
-                  "id": "6fadbf5a-0718-4212-b051-ca810bff450a",
-                  "game_result_id": "04580ac3-91b8-4851-9d9c-06bb423a2d5a",
-                  "round_number": 4,
-                  "score": 5581,
-                  "years_off": 21,
-                  "distance_meters": 201300,
-                  "created_at": "2026-12-05 08:38:02",
-                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
-                  "game_number": 1
-                },
-                {
-                  "id": "bcabe52f-6832-4cbd-a981-2bb593d89b85",
-                  "game_result_id": "04580ac3-91b8-4851-9d9c-06bb423a2d5a",
-                  "round_number": 5,
-                  "score": 8375,
-                  "years_off": 8,
-                  "distance_meters": 8800,
-                  "created_at": "2026-12-05 08:38:02",
-                  "participant_id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
-                  "game_number": 1
-                }
-              ]
-            }
-          },
-          "cumulativeGp": {
-            "1": 15,
-            "2": 15
-          },
-          "trend": "same"
-        },
-        {
-          "id": "4a1e4c19-6325-4951-b153-193f9f57606b",
-          "name": "cyberpunkych",
-          "totalGp": 13,
-          "games": {
-            "1": {
-              "score": 34371,
-              "gp": 13,
-              "bonus": 0,
-              "total": 13,
-              "rank": 5,
-              "rounds": []
-            }
-          },
-          "cumulativeGp": {
-            "1": 13,
-            "2": 13
-          },
-          "trend": "same"
-        },
-        {
-          "id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
-          "name": "kirik_wow",
-          "totalGp": 11,
-          "games": {
-            "1": {
-              "score": 26239,
-              "gp": 11,
-              "bonus": 0,
-              "total": 11,
-              "rank": 6,
-              "rounds": [
-                {
-                  "id": "fb2fac7e-3f9a-4e9f-9bf5-a49767a47d45",
-                  "game_result_id": "dbb152d6-ca33-44c7-b193-6437cf5579e1",
-                  "round_number": 1,
-                  "score": 6932,
-                  "years_off": 15,
-                  "distance_meters": 831,
-                  "created_at": "2026-12-05 08:37:33",
-                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
-                  "game_number": 1
-                },
-                {
-                  "id": "e679e3d1-9c53-4c15-b616-55df3d09fa74",
-                  "game_result_id": "dbb152d6-ca33-44c7-b193-6437cf5579e1",
-                  "round_number": 2,
-                  "score": 5451,
-                  "years_off": 8,
-                  "distance_meters": 1769400,
-                  "created_at": "2026-12-05 08:37:33",
-                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
-                  "game_number": 1
-                },
-                {
-                  "id": "885aaaa9-a06d-4daa-8d1f-f11a8f3d1f31",
-                  "game_result_id": "dbb152d6-ca33-44c7-b193-6437cf5579e1",
-                  "round_number": 3,
-                  "score": 5426,
-                  "years_off": 37,
-                  "distance_meters": 3600,
-                  "created_at": "2026-12-05 08:37:33",
-                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
-                  "game_number": 1
-                },
-                {
-                  "id": "fef9bcff-d41b-41bc-8150-fef4d1cd9b3b",
-                  "game_result_id": "dbb152d6-ca33-44c7-b193-6437cf5579e1",
-                  "round_number": 4,
-                  "score": 1585,
-                  "years_off": 19,
-                  "distance_meters": 5524900,
-                  "created_at": "2026-12-05 08:37:33",
-                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
-                  "game_number": 1
-                },
-                {
-                  "id": "c5aca21c-f525-4311-a702-26df920ace1a",
-                  "game_result_id": "dbb152d6-ca33-44c7-b193-6437cf5579e1",
-                  "round_number": 5,
-                  "score": 6845,
-                  "years_off": 15,
-                  "distance_meters": 12100,
-                  "created_at": "2026-12-05 08:37:33",
-                  "participant_id": "29b762e6-40f6-4e53-8bf5-0de16cb74e4a",
-                  "game_number": 1
-                }
-              ]
-            }
-          },
-          "cumulativeGp": {
-            "1": 11,
-            "2": 11
+            "2": 17,
+            "3": 17
           },
           "trend": "same"
         }
@@ -1196,12 +2523,12 @@
       "analytics": {
         "cup": {
           "chiefGeographer": {
-            "id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
-            "name": "jvkukushkina",
-            "avgDist": 36060.4,
-            "avgYears": 8.6,
-            "variance": null,
-            "scoresCount": 1
+            "id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+            "name": "qocjvjskaj",
+            "avgDist": 212501.26666666666,
+            "avgYears": 9.266666666666667,
+            "variance": 12772136,
+            "scoresCount": 3
           },
           "keeperOfEpochs": {
             "id": "3983e7a2-7192-489e-8285-69092fba4b3e",
@@ -1211,13 +2538,27 @@
             "variance": null,
             "scoresCount": 1
           },
-          "ironclad": null,
-          "rollercoaster": null,
+          "ironclad": {
+            "id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+            "name": "qocjvjskaj",
+            "avgDist": 212501.26666666666,
+            "avgYears": 9.266666666666667,
+            "variance": 12772136,
+            "scoresCount": 3
+          },
+          "rollercoaster": {
+            "id": "4a1e4c19-6325-4951-b153-193f9f57606b",
+            "name": "cyberpunkych",
+            "avgDist": 3489820,
+            "avgYears": 8.4,
+            "variance": 32399483.555555552,
+            "scoresCount": 3
+          },
           "comebacker": null,
-          "disasterScaleKm": 16942.788,
-          "timeTravelYears": 250,
-          "needsWork": "years",
-          "gotSmarter": null
+          "disasterScaleKm": 54499.293,
+          "timeTravelYears": 443,
+          "needsWork": "locations",
+          "gotSmarter": true
         },
         "games": {
           "1": {
@@ -1234,6 +2575,38 @@
             "stuckInTextures": {
               "round": "3",
               "avgScore": 6063.6
+            }
+          },
+          "2": {
+            "iWasHere": {
+              "id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+              "name": "qocjvjskaj",
+              "distance": 392160
+            },
+            "iLivedHere": {
+              "id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+              "name": "jvkukushkina",
+              "avgYears": 4.6
+            },
+            "stuckInTextures": {
+              "round": "2",
+              "avgScore": 5942
+            }
+          },
+          "3": {
+            "iWasHere": {
+              "id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+              "name": "jvkukushkina",
+              "distance": 24887
+            },
+            "iLivedHere": {
+              "id": "46b8696c-6410-428c-a360-093e4fdb7ff0",
+              "name": "jvkukushkina",
+              "avgYears": 3
+            },
+            "stuckInTextures": {
+              "round": "3",
+              "avgScore": 7556
             }
           }
         }

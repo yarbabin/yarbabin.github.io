@@ -6,12 +6,12 @@
     "telegram_username": null
   },
   "bestResultAllTime": {
-    "total_score": 48069,
-    "game_number": 9,
-    "cup_name": "От Одессы до Мурманска",
-    "cup_id": "bb374ebd-2032-4dcb-9881-ab34a5cecbce"
+    "total_score": 48972,
+    "game_number": 3,
+    "cup_name": "Косоварские договоренности",
+    "cup_id": "b59355e9-86a9-4ef3-a457-5cb46102c4ee"
   },
-  "averageResultAllTime": 44983.032258064515,
+  "averageResultAllTime": 45156.69696969697,
   "bestResultInCup": {
     "total_score": 48069,
     "game_number": 9,
@@ -26,7 +26,7 @@
   "previousCupsPlaces": [
     {
       "cup_name": "Косоварские договоренности",
-      "place": 4,
+      "place": 3,
       "league_name": "Основа",
       "created_at": "2026-12-05 08:19:04"
     },
