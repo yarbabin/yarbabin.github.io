@@ -11,14 +11,14 @@
     "cup_name": "От Одессы до Мурманска",
     "cup_id": "bb374ebd-2032-4dcb-9881-ab34a5cecbce"
   },
-  "averageResultAllTime": 41419.06976744186,
+  "averageResultAllTime": 41484.63636363636,
   "bestResultInCup": {
     "total_score": 47229,
     "game_number": 1,
     "cup_name": "Косоварские договоренности",
     "cup_id": "b59355e9-86a9-4ef3-a457-5cb46102c4ee"
   },
-  "averageResultInCup": 46159.333333333336,
+  "averageResultInCup": 45695.5,
   "currentCupPlace": {
     "place": 4,
     "league_name": "Основа"
