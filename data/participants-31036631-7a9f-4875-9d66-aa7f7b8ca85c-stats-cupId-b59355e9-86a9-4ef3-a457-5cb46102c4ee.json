@@ -1,0 +1,46 @@
+{
+  "participant": {
+    "id": "31036631-7a9f-4875-9d66-aa7f7b8ca85c",
+    "name": "qocjvjskaj",
+    "created_at": "2026-05-16 17:50:18",
+    "telegram_username": null
+  },
+  "bestResultAllTime": {
+    "total_score": 45650,
+    "game_number": 4,
+    "cup_name": "От Одессы до Мурманска",
+    "cup_id": "bb374ebd-2032-4dcb-9881-ab34a5cecbce"
+  },
+  "averageResultAllTime": 38131.06060606061,
+  "bestResultInCup": {
+    "total_score": 44793,
+    "game_number": 3,
+    "cup_name": "Косоварские договоренности",
+    "cup_id": "b59355e9-86a9-4ef3-a457-5cb46102c4ee"
+  },
+  "averageResultInCup": 40984.25,
+  "currentCupPlace": {
+    "place": 2,
+    "league_name": "Любительская"
+  },
+  "previousCupsPlaces": [
+    {
+      "cup_name": "От Одессы до Мурманска",
+      "place": 4,
+      "league_name": "Любительская",
+      "created_at": "2026-09-02 17:55:56"
+    },
+    {
+      "cup_name": "Американский халифат",
+      "place": 8,
+      "league_name": "Любительская",
+      "created_at": "2026-05-16 17:46:17"
+    },
+    {
+      "cup_name": "Кубок Соединенных Штатов Гренландии",
+      "place": 7,
+      "league_name": "Претенденты",
+      "created_at": "2026-02-21 00:00:00"
+    }
+  ]
+}
